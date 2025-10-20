@@ -9,3 +9,7 @@ reset을 위한 dummy text1
 reset을 위한 dummy text2
 
 reset을 위한 dummy text3
+
+커밋을 되돌려보는 실습을 진행 중입니다.
+커밋을 되돌려보는 실습을 진행 중입니다.
+커밋을 되돌려보는 실습을 진행 중입니다.
