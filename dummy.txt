@@ -10,8 +10,14 @@ reset을 위한 dummy text2
 
 reset을 위한 dummy text3
 
+<<<<<<< HEAD
 test
 test
 test
 test
 test
+=======
+커밋을 되돌려보는 실습을 진행 중입니다.
+커밋을 되돌려보는 실습을 진행 중입니다.
+커밋을 되돌려보는 실습을 진행 중입니다.
+>>>>>>> parent of f3e2581 (Revert "git reset test")
